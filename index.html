@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>PPM Ultimate Study Portal — Score 80+</title>
+  
+  <!-- Google Fonts for premium editorial typography balance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Main Premium CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- App Main Core Layout -->
+  <div id="app-layout">
+    
+    <!-- DESKTOP FIXED SIDEBAR NAVIGATION -->
+    <aside class="sidebar">
+      <div class="logo-container">
+        <div class="logo-icon">P</div>
+        <div class="logo-text">
+          <h1>PPM Portal</h1>
+          <p>Score 80+ Edition</p>
+        </div>
+      </div>
+      
+      <nav class="nav-menu">
+        <div class="nav-section-title">Home</div>
+        <div class="nav-item active" data-tab="dashboard">
+          <span class="nav-item-icon">🏠</span> Dashboard
+        </div>
+        
+        <div class="nav-section-title">Syllabus Guides</div>
+        <div class="nav-item" data-tab="unit1">
+          <span class="nav-item-icon">1</span> Unit 1: Intro
+        </div>
+        <div class="nav-item" data-tab="unit2">
+          <span class="nav-item-icon">2</span> Unit 2: Planning
+        </div>
+        <div class="nav-item" data-tab="unit3">
+          <span class="nav-item-icon">3</span> Unit 3: Motivation
+        </div>
+        <div class="nav-item" data-tab="unit4">
+          <span class="nav-item-icon">4</span> Unit 4: Leadership
+        </div>
+        <div class="nav-item" data-tab="unit5">
+          <span class="nav-item-icon">5</span> Unit 5: Contemporary
+        </div>
+        
+        <div class="nav-section-title">Solved Papers</div>
+        <div class="nav-item" data-tab="pyq2024">
+          <span class="nav-item-icon">📄</span> 2024 PYQ
+        </div>
+        <div class="nav-item" data-tab="pyq2025">
+          <span class="nav-item-icon">📄</span> 2025 PYQ
+        </div>
+        <div class="nav-item" data-tab="pyqsessional">
+          <span class="nav-item-icon">📝</span> Sessional Exam
+        </div>
+      </nav>
+    </aside>
+    
+    <!-- MAIN INTERACTIVE READER PANEL -->
+    <main class="main-content">
+      
+      <!-- STICKY TOP CONTROLS BAR -->
+      <header class="top-bar">
+        <div class="active-document-title">
+          <h2 id="header-title">PPM Study Portal</h2>
+        </div>
+      </header>
+      
+      <!-- READING CONTAINER FOR MARKDOWN CARDS -->
+      <section class="reader-container">
+        <div class="reading-text" id="reading-text-panel">
+          <!-- Injected dynamically by app.js -->
+        </div>
+      </section>
+      
+    </main>
+  </div>
+
+  <!-- MOBILE FLOATING MENU PILL -->
+  <div class="floating-menu-container">
+    <div class="floating-menu-pill" id="mobile-menu-trigger">
+      <span>☰</span> Study Archive
+    </div>
+  </div>
+
+  <!-- MOBILE MENU DRAWER OVERLAY & PANEL -->
+  <div class="mobile-drawer-overlay"></div>
+  <div class="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <h3>All Study Resources</h3>
+      <span class="mobile-drawer-close">&times;</span>
+    </div>
+    <nav class="mobile-drawer-list">
+      <div class="mobile-drawer-item" data-tab="dashboard">🏠 Main Dashboard</div>
+      <div class="mobile-drawer-item" data-tab="unit1">1 Unit 1: Introduction</div>
+      <div class="mobile-drawer-item" data-tab="unit2">2 Unit 2: Planning & Strategy</div>
+      <div class="mobile-drawer-item" data-tab="unit3">3 Unit 3: Motivation</div>
+      <div class="mobile-drawer-item" data-tab="unit4">4 Unit 4: Leadership</div>
+      <div class="mobile-drawer-item" data-tab="unit5">5 Unit 5: Contemporary Issues</div>
+      <div class="mobile-drawer-item" data-tab="pyq2024">📄 2024 Solved PYQ</div>
+      <div class="mobile-drawer-item" data-tab="pyq2025">📄 2025 Solved PYQ</div>
+      <div class="mobile-drawer-item" data-tab="pyqsessional">📝 Solved Sessional Paper</div>
+    </nav>
+  </div>
+
+  <!-- Main Portal Javascript Core Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
