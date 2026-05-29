@@ -31,6 +31,7 @@
   margin: 0;
   padding: 0;
   -webkit-tap-highlight-color: transparent;
+  overflow-wrap: break-word;
 }
 
 body {
@@ -394,6 +395,12 @@ table.custom-table tr:last-child td {
    MOBILE SCALING & RESPONSIVENESS
    ========================================================================== */
 @media (max-width: 1024px) {
+  /* CRITICAL: Force block layout on mobile to prevent flexbox clipping/overflow */
+  #app-layout {
+    display: block;
+    width: 100%;
+  }
+
   /* Hide desktop sidebar */
   aside.sidebar {
     display: none;
@@ -401,22 +408,32 @@ table.custom-table tr:last-child td {
 
   main.main-content {
     margin-left: 0;
+    width: 100%;
+    max-width: 100%;
+    min-width: 100%;
+    overflow-x: hidden;
     padding-bottom: 6rem;
   }
 
   header.top-bar {
     padding: 0 1.25rem;
     height: 55px;
+    width: 100%;
   }
 
   .active-document-title h2 {
     font-size: 1rem;
+    white-space: normal; /* Ensure title wraps on narrow screens */
+    overflow-wrap: break-word;
   }
 
   /* Full screen width margins for true mobile reading */
   .reader-container {
-    margin: 2rem auto;
-    padding: 0 1.25rem; /* Margins set to look like clean book pages */
+    margin: 1.5rem 0;
+    padding: 0 1.25rem;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
   }
 
   .card {
